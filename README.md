@@ -20,6 +20,8 @@ There is not setBalance() because the balance is supposed to change when there i
 There is also no getPin() method because the PIN is a private code used for security purposes, adding such a method exposes the PIN to whoever has access to the right credentials.  
 If balance were public, any code could edit it.
 
-   
+An AI tool was used to better understand the try and catch method before using it.
+
+
 
 
