@@ -22,8 +22,4 @@ public class Taxi extends Vehicle{
         return super.getDetails() + " | Has A/C: " + airConditioned;
     }
 
-    @Override
-    public String getRegistrationNumber() {
-        return "test";
-    }
 }

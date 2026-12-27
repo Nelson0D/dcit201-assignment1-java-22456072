@@ -43,3 +43,11 @@ Vehicle
 ----VipBus
 ```
 
+## Q2 Compile Error
+```
+java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+  overridden method is final
+
+- This happens because getRegistrationNumber() is declared as final in Vehicle class, so subclasses can inherit it but cannot override it.
+```
+
