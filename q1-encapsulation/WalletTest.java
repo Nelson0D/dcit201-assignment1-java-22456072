@@ -1,3 +1,4 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 1
 public class WalletTest {
     public static void main(String[] args) {
         MomoWallet kofi = new MomoWallet("Kofi Ampadu", "0201234567", "2012");

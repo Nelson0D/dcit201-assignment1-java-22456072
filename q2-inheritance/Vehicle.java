@@ -1,3 +1,4 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 2
 public class Vehicle {
     private final String registrationNumber;
     private final int capacity;

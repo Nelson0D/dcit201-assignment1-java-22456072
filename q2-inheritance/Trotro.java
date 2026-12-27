@@ -1,3 +1,4 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 2
 public class Trotro extends Vehicle{
     private final String route;
 

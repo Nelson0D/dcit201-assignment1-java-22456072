@@ -1,3 +1,5 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 2
+
 public class Taxi extends Vehicle{
     private boolean airConditioned;
 
@@ -18,5 +20,10 @@ public class Taxi extends Vehicle{
     @Override
     public  String getDetails() {
         return super.getDetails() + " | Has A/C: " + airConditioned;
+    }
+
+    @Override
+    public String getRegistrationNumber() {
+        return "test";
     }
 }

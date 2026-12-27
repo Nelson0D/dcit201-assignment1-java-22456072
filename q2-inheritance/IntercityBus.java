@@ -1,3 +1,5 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 2
+
 class IntercityBus extends Vehicle{
     private final String company;
 
