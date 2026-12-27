@@ -3,8 +3,8 @@ class MomoWallet {
     private String ownerName;
     private final String phoneNumber;
     private String pin;
-    private float balance;
-    private float withdrawnToday;
+    private double balance;
+    private double withdrawnToday;
     private int transactionCount;
 
     public static final double DAILY_LIMIT = 5000.0;
@@ -37,6 +37,7 @@ class MomoWallet {
             return false;
         }
         balance += amount;
+        transactionCount++;
         return true;
     }
 
@@ -46,6 +47,7 @@ class MomoWallet {
         }
         balance -= amount;
         withdrawnToday += amount;
+        transactionCount++;
         return true;
     }
 
@@ -57,6 +59,7 @@ class MomoWallet {
             return false;
         }
         to.deposit(amount);
+        transactionCount++;
         return true;
     }
 
@@ -72,4 +75,30 @@ class MomoWallet {
         this.pin = newPin;
         return true;
     }
+
+    public String getOwnerName() {
+        return ownerName;
+    }
+
+    public String getPhoneNumber(){
+        return phoneNumber;
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+
+    public int getTransactionCount() {
+        return transactionCount;
+    }
+
+    public String getMaskedPhone(){
+        return phoneNumber.substring(0, 3) + "****" + phoneNumber.substring(7);
+        }
+
+    @Override
+    public String toString() {
+        return ownerName + " " + "(" + getMaskedPhone() + "):" + "GHS" + String.format("%.2f",balance);
+    }
 }
+
