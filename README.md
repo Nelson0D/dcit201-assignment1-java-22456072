@@ -15,12 +15,21 @@ Error: Phone number must and have 10 digits
 Kofi Ampadu (020****567):GHS4600.00  
 Kwame Boateng (054****567):GHS0.00  
 ```
+
+## How to Run Q1:
+```
+Run using the WalletTest file.
+```
 ## README Q1 Answer:
 ```
 There is not setBalance() because the balance is supposed to change when there is a deposit, and not how the user sees fit.  
 There is also no getPin() method because the PIN is a private code used for security purposes, adding such a method exposes the PIN to whoever has access to the right credentials.  
 If balance were public, any code could edit it.
 
+```
+
+## Q1 AI Use:
+```
 An AI tool was used to better understand the try and catch method before using it.
 ```
 
@@ -35,6 +44,9 @@ Fare for 20KM GHS 55.0
 Details: Reg: GE-3874-98 | Capacity: 25 | Company: VIP Bus | Has WIFI: true
 Fare for 20KM GHS 90.0
 ```
+
+## How to Run Q2:
+```Run using the VehicleTest file.```
 
 ## Question 2 README ANSWER: 
 ```
@@ -66,7 +78,12 @@ Kwame  working hours: 200.0 hours.
 Kojo  total sales: 35.0
 Ameyaw  is on a fixed amount.
 ```
-## README QUESTION ANSWER
+
+## How to Run Q3:
+```
+Run using the PayrollTest file.
+```
+## README QUESTION 3 ANSWER
 ```
 Compile-time polymorphism: Payroll class has two calculateBonus() methods with the same name but different parameters. The compiler chooses one of these methods based on the arguments.
 
@@ -89,7 +106,10 @@ SMS sent to 0542468024 scheduled for 2026-10-12 12:00
 Email sent to kofi@email.com scheduled for 2026-10-12 12:00
 ```
 
-## README QUESTION ANSWERS
+## How to Run Q4:
+```Run using the NotificationTest file.```
+
+## README QUESTION 4 ANSWERS
 
 ```
 Compile error: Notification is abstract; cannot be instantiated
@@ -99,3 +119,6 @@ Notification is declared as abstact, so an object can not be created direcctly f
 Notification is an abstract class because every lesser notification is a Notification and they share recepients, message, constructors and even the send() method.
 Schedule is an interface because it describes an action, which can be implemented.
 ```
+
+## Q4 AI use;
+```An AI tool was used for clarification on use and implementation of the java.util.list```
