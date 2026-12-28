@@ -1,3 +1,5 @@
+//name: Nelson Owusu Duodu   Student ID: 22456072   Question 3
+
 class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
