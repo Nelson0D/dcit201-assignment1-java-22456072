@@ -74,3 +74,28 @@ Run-time polymorphism: A few of the class override getRole() and calculatePay() 
 
 Why the role is correct: The Employee[] array only holds the employee types, so when the getRole() is called, Java retrieves the role for the actual employee type.
 ```
+
+
+## - Question 4
+## Code output
+```
+Channel: SMS Recipient: 0201234567 Message: Hello World Cost: 0.05
+Channel: SMS Recipient: 0542468024 Message: This is a long message.This is... Cost: 0.1
+Failed: invalid recipient
+Channel: Email Recipient: kofi@email.com Message: Sending an email this time. Cost: 0.0
+Failed: invalid recipient
+Total cost: GHS 0.15 SMS sent to 0201234567 scheduled for 2026-10-12 12:00
+SMS sent to 0542468024 scheduled for 2026-10-12 12:00
+Email sent to kofi@email.com scheduled for 2026-10-12 12:00
+```
+
+## README QUESTION ANSWERS
+
+```
+Compile error: Notification is abstract; cannot be instantiated
+
+Notification is declared as abstact, so an object can not be created direcctly from it.
+
+Notification is an abstract class because every lesser notification is a Notification and they share recepients, message, constructors and even the send() method.
+Schedule is an interface because it describes an action, which can be implemented.
+```

@@ -16,7 +16,7 @@ public class NotificationTest {
         service.add(new EmailNotification("tok_123", "New message"));
 
         double total = service.sendAll();
-        System.out.print("Total cost: GHS " + total);
+        System.out.print("Total cost: GHS " + String.format("%.2f",total) + " ");
 
         service.scheduleAll("2026-10-12 12:00");
     }

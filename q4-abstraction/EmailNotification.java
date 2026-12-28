@@ -36,6 +36,6 @@ public class EmailNotification extends Notification implements Schedulable {
 
     @Override
     public String schedule(String dateTime) {
-        return "Email sent to" + getRecipient() + " scheduled for " + dateTime;
+        return "Email sent to " + getRecipient() + " scheduled for " + dateTime;
     }
 }
