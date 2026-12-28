@@ -3,7 +3,7 @@
 public class VipBus extends IntercityBus{
     private final boolean hasWifi;
 
-    VipBus(String registrationNumber, int capacity, double baseFare, String company, boolean hasWifi) {
+    public VipBus(String registrationNumber, int capacity, double baseFare, String company, boolean hasWifi) {
         super(registrationNumber, capacity, baseFare, company);
         this.hasWifi = hasWifi;
     }

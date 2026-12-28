@@ -5,7 +5,7 @@ public class Vehicle {
     protected double baseFare;
     final double RATE_PER_KM = 1.50;
 
-    Vehicle(String registrationNumber, int capacity, double baseFare) {
+    public Vehicle(String registrationNumber, int capacity, double baseFare) {
         this.registrationNumber = registrationNumber;
         this.capacity = capacity;
         this.baseFare = baseFare;

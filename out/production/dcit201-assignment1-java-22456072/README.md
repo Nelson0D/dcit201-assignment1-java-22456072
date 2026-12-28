@@ -51,3 +51,22 @@ java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in
 - This happens because getRegistrationNumber() is declared as final in Vehicle class, so subclasses can inherit it but cannot override it.
 ```
 
+## - Question 3
+## Code output
+```
+Staff ID: EM01 | Name: Kofi  | Role: Salaried | Pay: 3000.0
+Staff ID: EM02 | Name: Kwame  | Role: Hourly | Pay: 3300.0
+Staff ID: EM03 | Name: Kojo  | Role: Commission | Pay: 2525.0
+Staff ID: EM04 | Name: Ameyaw  | Role: Intern | Pay: 1200.0
+Total payroll: GHS 10025.0 Default bonus: GHS 300.0 Other bonus: GHS 600.0
+Kofi  is on a fixed amount.
+Kwame  working hours: 200.0 hours.
+Kojo  total sales: GHS 35.0
+Ameyaw  is on a fixed amount.
+```
+## README QUESTION ANSWER
+Compile-time polymorphism: Payroll class has two calculateBonus() methods with the same name but different parameters. The compiler chooses one of these methods based on the arguments.
+
+Run-time polymorphism: A few of the class override getRole() and calculatePay() methods. Java picks the suitable version while running.
+
+Why the role is correct: The Employee[] array only holds the employee types, so when the getRole() is called, Java retrieves the role for the actual employee type.

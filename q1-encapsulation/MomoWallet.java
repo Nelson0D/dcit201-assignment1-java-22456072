@@ -9,7 +9,7 @@ class MomoWallet {
 
     public static final double DAILY_LIMIT = 5000.0;
 
-    MomoWallet(String ownerName, String phoneNumber, String pin) {
+    public MomoWallet(String ownerName, String phoneNumber, String pin) {
         if (phoneNumber == null || phoneNumber.length() != 10) {
             throw new IllegalArgumentException("Phone number must and have 10 digits");
         }

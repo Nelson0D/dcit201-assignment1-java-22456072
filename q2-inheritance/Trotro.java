@@ -2,7 +2,7 @@
 public class Trotro extends Vehicle{
     private final String route;
 
-    Trotro(String registrationNumber,int capacity ,double baseFare , String route) {
+    public Trotro(String registrationNumber,int capacity ,double baseFare , String route) {
     super(registrationNumber, capacity, baseFare);
     this.route = route;
     }
